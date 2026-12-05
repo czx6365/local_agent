@@ -1,0 +1,21 @@
+# 密钥
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# 本地知识库、索引和回收文件
+data/
+doc/
+
+# 本机配置
+.DS_Store
+.vscode/
